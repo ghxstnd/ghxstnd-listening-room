@@ -130,7 +130,8 @@ document.getElementById('audioFiles').addEventListener('change',async event=>{
 // Пример: "bad guy": "assets/music/bad-guy.mp3"
 const codedAudio = {
  "CURSE": "songs/cursee.mp3",
- "ocean eyes": "assets/music/ocean-eyes.mp3"
+ "intro": "songs/firstrnb.mp3"
+ "dontwasteyourtime": "songs/dontwasteyourtime.mp3"
 };
 function findCodedAudio(song){
  const wanted=normalizeTrackName(song);
@@ -173,7 +174,7 @@ audioPlayer.addEventListener('pause',()=>{document.getElementById('playButton').
 audioPlayer.addEventListener('play',()=>{document.getElementById('playButton').textContent='Ⅱ'});
 loadSavedAudio();
 const albums=[
- {title:"THE DARK SIDE",year:"2027",type:"DEBUT ALBUM",cover:"c1",tracks:["CURSE"]},
+ {title:"THE DARK SIDE",year:"2027",type:"DEBUT ALBUM",cover:"c1",tracks:["intro", "CURSE", "dontwasteyourtime"]},
  ];
 let current={song:"",album:""};let currentIndex=0;
 const all=albums.flatMap(a=>a.tracks.map((t,i)=>({song:t,album:a.title,year:a.year,index:i})));
